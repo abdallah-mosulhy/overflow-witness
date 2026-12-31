@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; frame-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Measure real CSS overflow in five controlled pages. Learn how to isolate pseudo-elements, native inputs and tied offenders with Playwright.">
+<title>Overflow Witness • CSS diagnosis lab</title>
+<style>/* CSS */</style></head>
+<body>
+<header><div class="shell">
+<div class="brand"><span class="logo" aria-hidden="true"><i></i></span>Overflow Witness</div>
+<div class="links"><span>v1.0.0</span><a href="https://github.com/abdallah-mosulhy/overflow-witness/releases/tag/v1.0.0">Get the skill ↗</a><a href="https://github.com/abdallah-mosulhy/overflow-witness">GitHub ↗</a></div>
+</div></header>
+<main class="shell">
+<div class="heading"><div><p class="eyebrow">CSS DIAGNOSIS LAB</p><h1>Where’s the extra width?</h1>
+<p class="lede">Test five layouts in your browser. See what a rectangle scan misses.</p></div>
+<label>Viewport <select id="width"><option>320</option><option>390</option><option selected>780</option><option>1024</option><option>1280</option></select> px</label></div>
+<nav aria-label="Choose a layout" id="cases"></nav>
+<section class="measure" aria-live="polite">
+<div class="figure">
+<div class="section"><b id="caseId"></b><span id="state">Measuring…</span></div>
+<h2 id="headline">Checking layout</h2><p id="intro"></p>
+<div class="bar" id="bar" aria-hidden="true"><div class="track"><div id="edge"></div><div id="over"></div></div>
+<div class="numbers"><span id="start"></span><b id="end"></b></div></div>
+<div id="stats"></div>
+</div>
+<div class="evidence">
+<div class="section"><b>Witness</b><span id="tests"></span></div>
+<div id="witness"></div>
+<p id="why"></p>
+<div id="outcome"></div>
+</div>
+</section>
+<div class="source">
+<div class="tile"><div class="section"><b>Fixture CSS</b><span id="direction"></span></div>
+<pre id="rule"></pre><details><summary>Fixture HTML</summary><pre id="markup"></pre></details></div>
+<div class="tile"><div class="section"><b>Targeted change</b><button id="apply" type="button">Apply fix</button></div>
+<pre id="fix"></pre><details><summary>Raw report</summary><pre id="report"></pre></details></div>
+</div>
+<div id="note">Measurements come from a local test frame. Suppressing a box can change the entire layout. Always verify the fix at other widths.</div>
+</main>
+<iframe id="lab" title="Controlled test fixture" aria-hidden="true" tabindex="-1" inert></iframe>
+<script>/* SCRIPT */</script>
+</body></html>

@@ -1,0 +1,18 @@
+{
+  "name": "overflow-witness",
+  "version": "1.0.0",
+  "description": "Find a set of boxes that explains a horizontal scroll width in a disposable Playwright page.",
+  "license": "MIT",
+  "author": "Abdallah Mosulhy",
+  "type": "module",
+  "exports": "./probe.mjs",
+  "files": ["probe.mjs", "fixtures.mjs", "SKILL.md", "lab.cjs", "README.ar.md"],
+  "homepage": "https://abdallah-mosulhy.github.io/overflow-witness/",
+  "repository": "github:abdallah-mosulhy/overflow-witness",
+  "keywords": ["playwright", "css", "overflow", "agent-skills", "responsive-design", "webkit"],
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node build.mjs --check && node lab.cjs && node browser.cjs"
+  },
+  "devDependencies": {"playwright": "1.62.1"}
+}

@@ -1,10 +1,17 @@
-# Overflow Witness
+# Overflow Witness · Playwright horizontal overflow diagnostics
 
 **A Playwright helper and Agent Skill for horizontal scrolling bugs.** Identify pseudo-elements, file inputs and equally wide siblings that can defeat a simple bounding-box scan.
 
-[Try the live lab](https://abdallah-mosulhy.github.io/overflow-witness/) · [Offline HTML](https://github.com/abdallah-mosulhy/overflow-witness/releases/download/v1.0.0/overflow-witness.html) · [Agent Skill ZIP](https://github.com/abdallah-mosulhy/overflow-witness/releases/download/v1.0.0/overflow-witness-skill.zip) · [العربية](README.ar.md)
+[Try the live lab](https://abdallah-mosulhy.github.io/overflow-witness/) · [Offline HTML](https://github.com/abdallah-mosulhy/overflow-witness/releases/download/v1.0.0/overflow-witness.html) · [Agent Skill ZIP](https://github.com/abdallah-mosulhy/overflow-witness/releases/download/v1.0.0/overflow-witness-skill.zip) · [العربية](README.ar.md) · [More examples](https://abdallah-mosulhy.github.io/kitfold-html/examples.html)
+
+[![Narrow viewport → Measure scroll width → Find excess width](walkthrough.gif)](https://abdallah-mosulhy.github.io/overflow-witness/)
+
+<details>
+<summary>View the original still image</summary>
 
 ![A 780px viewport with 170 extra pixels and zero rectangle hits. Overflow Witness identifies an after pseudo-element.](preview.png)
+
+</details>
 
 A hidden file input added 40 pixels of scroll width in WebKit while every measured element fit the page. This tool came out of reproducing that bug. At 780px, open **File control** in the lab and compare engines. The five examples run in a local frame, work offline and never load a URL you supply.
 
@@ -97,3 +104,8 @@ Browser and platform versions can change these numbers. The [suite](lab.cjs) che
 ## Contributing
 
 A useful bug report includes an anonymized minimal fixture, engine, viewport, expected width and the report. Remove private content before sharing. [MIT](LICENSE).
+
+## Related tools
+
+- [Sticky Sweep](https://github.com/abdallah-mosulhy/sticky-sweep) — Compare sticky headers at the same scroll positions across browsers.
+- [Screenshot Lanes](https://github.com/abdallah-mosulhy/screenshot-lanes) — Find the tiny visual change hidden by a large layout shift.
